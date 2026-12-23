@@ -22,17 +22,16 @@ class Result {
      */
 
     public static List<Integer> rotateLeft(int d, List<Integer> arr) {
-    // Write your code here
-List <Integer> res=new ArrayList<>();
-for(int i=d;i<arr.size();i++){
-        res.add(arr.get(i));
-    }
-    for(int i=0;i<d;i++)
-    {
+  int k=d%arr.size();
+  ArrayList<Integer> res=new ArrayList<>();
+  for(int i=k;i<arr.size();i++){
+    res.add(arr.get(i));}
+    for(int i=0;i<k;i++){
         res.add(arr.get(i));
     }
     return res;
     }
+
 }
 
 public class Solution {
