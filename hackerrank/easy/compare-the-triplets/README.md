@@ -63,7 +63,7 @@ The second line contains <em>3</em> space-separated integers, <em>b[0]</em>, <em
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-01T05:45:16.357Z  
+**Submitted:** 2026-12-23T13:13:42.374Z  
 
 ```java
 import java.io.*;
@@ -90,20 +90,19 @@ class Result {
      */
 
     public static List<Integer> compareTriplets(List<Integer> a, List<Integer> b) {
-            int alice=0;
-            int bob=0;
-           
-            for(int i=0;i<3;i++)
-            {
-                    if(a.get(i)>b.get(i))
-                    {
-                        alice++;
-                    }
-                    else if(a.get(i)<b.get(i)){
-                    bob++;
-                 }
-            }
-         return Arrays.asList(alice,bob);
+ArrayList<Integer> res=new ArrayList<>();
+int ali=0,bo=0;
+for(int i=0;i<a.size();i++){
+    if(a.get(i)>b.get(i)){
+        ali++;
+    }
+    else if(a.get(i)<b.get(i)){
+        bo++;
+    }
+}
+res.add(ali);
+res.add(bo);
+return res;
     }
 
 }
