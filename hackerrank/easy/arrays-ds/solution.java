@@ -20,16 +20,16 @@ class Result {
      */
 
     public static List<Integer> reverseArray(List<Integer> a) {
-    // Write your code here
-    List<Integer> res=new ArrayList<>();
-        int n=a.size();
-        for(int i=n-1;i>=0;i--){
-            res.add(a.get(i));
-        }
-        
-    return res;
+    for(int i=0;i<a.size()/2;i++){
+        int temp=a.get(i);
+        a.set(i,a.get(a.size()-i-1));
+        a.set(a.size()-i-1,temp);
+    }
+    return a;
+    }
+
 }
-}
+
 public class Solution {
     public static void main(String[] args) throws IOException {
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(System.in));
